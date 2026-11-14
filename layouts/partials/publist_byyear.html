@@ -46,7 +46,7 @@
       <span class="pub-num pub-num-{{ .key }}">{{ .pfx }}{{ $num }}</span>
       <p><span class="pub-tag pub-tag-{{ .key }}">{{ .tag }}</span> {{ .cite | markdownify }}</p>
       {{- with .links }}
-      <p>{{ range . }}<a href="{{ .url }}">{{ with .icon }}{{ . }} {{ end }}{{ .label }}</a> {{ end }}</p>
+      <p>{{ range . }}<a href="{{ if and .url_en (ne $lang "ja") }}{{ .url_en }}{{ else }}{{ .url }}{{ end }}">{{ with .icon }}{{ . }} {{ end }}{{ .label }}</a> {{ end }}</p>
       {{- end }}
     </div>
 {{- end -}}

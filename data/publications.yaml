@@ -370,6 +370,7 @@ sections:
       - cite: "Yusuke Imoto, Takashi Amesaka, and **Daisuke Iwai**, “AeroPixels: Repurposing Ubiquitous Displays as Imperceptible Schlieren Light Sources for Airflow Interaction,” In Proceedings of the ACM Symposium on User Interface Software and Technology (UIST), Article No. 90, pp. 1-12, 2026."
         links:
           - { icon: "📄", label: "ACM", url: "https://doi.org/10.1145/3830398.3830604" }
+          - { icon: "🌐", label: "Project page", url: "https://www.xr.sys.es.osaka-u.ac.jp/projects/26-11-02-imoto-uist/", url_en: "https://www.xr.sys.es.osaka-u.ac.jp/en/projects/26-11-02-imoto-uist/" }
           - { icon: "📺", label: "Teaser", url: "https://youtu.be/ceCwP54D7yg" }
       - cite: "Takumi Kawano, Kohei Miura, **Daisuke Iwai**, “Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras,” CVPR 2026 (oral)"
         links:

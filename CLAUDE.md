@@ -20,7 +20,7 @@ Hugo 製の個人研究者サイト。**このファイルは Claude Code に前
 
 ## データが唯一の情報源（テンプレートを触らずデータで更新する）
 
-- `data/publications.yaml` … 全業績（英文＋和文を統合）。セクションに `ja_only: true` があれば和文ページのみ表示
+- `data/publications.yaml` … 全業績（英文＋和文を統合）。セクションに `ja_only: true` があれば和文ページのみ表示。`links` の各リンクに `url_en` を足すと英文ページではそちらのURLを使う（XRグループのプロジェクトページ等、和英でURLが違う場合用）
 - `data/cv.yaml` … 受賞・経歴・講演・特許・学会活動・メディア掲載
 - `data/projects.yaml` … トップのプロジェクトギャラリー
 - `content/_index.{ja,en}.md` … トップの本文、`content/publications/_index.{ja,en}.md` … 業績ページ
