@@ -65,7 +65,7 @@ Hugo 製の個人研究者サイト。**このファイルは Claude Code に前
 
 ```bash
 hugo --gc --minify 2>&1 | grep -iE "error|warn|Total"   # ビルド
-grep -oc 'pub-tag pub-tag-' public/en/publications/index.html   # 英文業績の件数（2026-09 時点 211、追記で増える）
-grep -oc 'pub-tag pub-tag-' public/publications/index.html      # 和文業績の件数（2026-09 時点 547、追記で増える）
+grep -oc 'pub-tag pub-tag-' public/en/publications/index.html   # 英文業績の件数（2026-12 時点 216、追記で増える）
+grep -oc 'pub-tag pub-tag-' public/publications/index.html      # 和文業績の件数（2026-12 時点 559、追記で増える）
 curl -sI https://diwai.github.io/ | head -3               # 公開状態
 ```
