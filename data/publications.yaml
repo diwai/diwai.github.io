@@ -143,7 +143,7 @@ sections:
       - cite: "Tatsuyuki Ueda, **Daisuke Iwai**, and Kosuke Sato, “IlluminatedZoom: Spatially Varying Magnified Vision Using Periodically Zooming Eyeglasses and a High-speed Projector,” Optics Express, Vol. 29, No. 11, pp. 16377-16395, 2021."
         links:
           - { icon: "📄", label: "Optica (open access)", url: "https://doi.org/10.1364/OE.427616" }
-      - cite: "Kazuyuki Niki, Megumi Yahara, Michiya Inagaki, Nana Takahashi, Akira Watanabe, Takeshi Okuda, Mikiko Ueda, **Daisuke Iwai**, Kosuke Sato, and Toshinori Ito, “Immersive Virtual Reality Reminiscence Reduces Anxiety in the Late Elderly without Causing Serious Side Effects: A Single-center, Pilot, and Randomized Crossover Study,” Frontiers in Human Neuroscience, Volume 14, Article 598161, 2021."
+      - cite: "Kazuyuki Niki, Megumi Yahara, Michiya Inagaki, Nana Takahashi, Akira Watanabe, Takeshi Okuda, Mikiko Ueda, **Daisuke Iwai**, Kosuke Sato, and Toshinori Ito, “Immersive Virtual Reality Reminiscence Reduces Anxiety in the Oldest-Old Without Causing Serious Side Effects: A Single-Center, Pilot, and Randomized Crossover Study,” Frontiers in Human Neuroscience, Volume 14, Article 598161, 2021."
         links:
           - { icon: "📄", label: "Frontiers (open access)", url: "https://doi.org/10.3389/fnhum.2020.598161" }
       - cite: "Yuta Itoh, Tobias Langlotz, Stefanie Zollmann, **Daisuke Iwai**, Kiyoshi Kiyokawa, and Toshiyuki Amano, “Computational Phase-Modulated Eyeglasses,” IEEE Transactions on Visualization and Computer Graphics, Vol. 27, No. 3, pp. 1916-1928, 2021."
@@ -166,7 +166,7 @@ sections:
           - { icon: "📺", label: "Teaser", url: "https://youtu.be/NGafcVO2euM" }
           - { icon: "📺", label: "Talk", url: "https://youtu.be/jIOaaNpd3-4" }
           - { icon: "🎖️", label: "Best Paper Nominee (IEEE VR 2020)", url: "http://ieeevr.org/2020/awards/conference.html" }
-      - cite: "Tatsuyuki Ueda, **Daisuke Iwai**, Takefumi Hiraki, and Kosuke Sato, “IlluminatedFocus: Vision Augmentation using Spatial Defocusing via Focal Sweep Eyeglasses and High-Speed Projection,” IEEE Transactions on Visualization and Computer Graphics (Proceedings of IEEE Conference on Virtual Reality and 3D User Interfaces), Vol. 26, No. 5, pp. 2051-2061, 2020."
+      - cite: "Tatsuyuki Ueda, **Daisuke Iwai**, Takefumi Hiraki, and Kosuke Sato, “IlluminatedFocus: Vision Augmentation using Spatial Defocusing via Focal Sweep Eyeglasses and High-Speed Projector,” IEEE Transactions on Visualization and Computer Graphics (Proceedings of IEEE Conference on Virtual Reality and 3D User Interfaces), Vol. 26, No. 5, pp. 2051-2061, 2020."
         links:
           - { icon: "📄", label: "IEEE", url: "https://doi.org/10.1109/TVCG.2020.2973496" }
           - { icon: "📄", label: "Preprint", url: "https://arxiv.org/abs/2002.02167" }
@@ -300,7 +300,7 @@ sections:
           - { icon: "📄", label: "Springer", url: "https://doi.org/10.1007/s10055-014-0256-y" }
           - { icon: "📄", label: "Preprint", url: "https://www.dropbox.com/s/16soil7gjw9msxp/VR_2014_DeforMe_punpongsanon.pdf?dl=0" }
           - { icon: "📺", label: "Teaser", url: "https://youtu.be/i3U93QTfzlg" }
-      - cite: "**Daisuke Iwai**, Kei Kodama, and Kosuke Sato, “Reducing Motion Blur Artifact of Foveal Projection for Dynamic Focus-Plus-Context Display,” IEEE Transactions on Circuits and Systems for Video Technology, Vol. 25, No. 4, pp. 547-556, 2015."
+      - cite: "**Daisuke Iwai**, Kei Kodama, and Kosuke Sato, “Reducing Motion Blur Artifact of Foveal Projection for a Dynamic Focus-Plus-Context Display,” IEEE Transactions on Circuits and Systems for Video Technology, Vol. 25, No. 4, pp. 547-556, 2015."
         links:
           - { icon: "🌐", label: "Project", url: "https://punpongsanon.info/deforme/index.html" }
           - { icon: "📄", label: "Springer", url: "https://doi.org/10.1007/s10055-014-0256-y" }
@@ -422,7 +422,7 @@ sections:
         links: []
       - cite: "Kohei Morita, Takefumi Hiraki, Haruka Matsukura, **Daisuke Iwai**, and Kosuke Sato, “Extension of Projection Area using Head Orientation in Projected Virtual Hand Interface for Wheelchair Users,” In Proceedings of Annual Conference of the Society of Instrument and Control Engineers of Japan (SICE), pp. 421-426, 2020."
         links: []
-      - cite: "Ying-Ju Lin, Parinya Punpongsanon, Xin Wen, **Daisuke Iwai**, Kosuke Sato, Marianna Obrist, and Stefanie Mueller, “FoodFab: Creating Food Perception Tricks using Food 3D Printing,” In Proceedings of ACM SIGCHI Conference on Human Factors in Computing Systems (CHI), pp. 294:1-294:13, 2020."
+      - cite: "Ying-Ju Lin, Parinya Punpongsanon, Xin Wen, **Daisuke Iwai**, Kosuke Sato, Marianna Obrist, and Stefanie Mueller, “FoodFab: Creating Food Perception Illusions using Food 3D Printing,” In Proceedings of ACM SIGCHI Conference on Human Factors in Computing Systems (CHI), pp. 294:1-294:13, 2020."
         links:
           - { icon: "🌐", label: "Project", url: "https://hcie.csail.mit.edu/research/foodfab/foodfab.html" }
           - { icon: "📄", label: "ACM", url: "https://doi.org/10.1145/3313831.3376421" }
@@ -1106,7 +1106,7 @@ sections:
         links: []
       - cite: "本田健斗, 松倉悠, **岩井大輔**, 石田寛, 佐藤宏介, “ガスの吸脱着に基づく匂い変調デバイスに関する基礎的検討,” 令和2年電気学会全国大会講演論文集, p. 238, 2020."
         links: []
-      - cite: "藤野佑一, 松倉悠, 平木剛史, **岩井大輔**, 佐藤宏介, “温湿度変調に基づきにおいを変調させる空気提示装置,” 電気学会ケミカルセンサ/バイオ・マイクロマシン合同研究会資料, CHS-20-7, 2020."
+      - cite: "藤野佑一, 松倉悠, 平木剛史, **岩井大輔**, 佐藤宏介, “温湿度制御に基づきにおいの印象を変調させる空気提示装置,” 電気学会研究会資料, CHS-20-001-010/BMS-20-001-010, 2020."
         links: []
       - cite: "宮武大和, 平木剛史, 前田智祐, **岩井大輔**, 佐藤宏介, “HaptoMapping: 映像への不可視な情報埋め込みによる視触覚重畳提示,” 情報処理学会インタラクション2020論文集, pp. 425–430, 2020."
         links: []
@@ -1138,7 +1138,7 @@ sections:
         links: []
       - cite: "藤野佑一, 松倉悠, **岩井大輔**, 佐藤宏介, “温冷風を利用した匂いの変調,” 電気学会全国大会論文集, pp. 287-288, 2019."
         links: []
-      - cite: "浜崎巧, 伊藤勇太, 廣井裕一, **岩井大輔**, 杉本麻樹, “[解説]光学透過型へツドマウントディスプレイを組み合わせた高ダイナミックレンジなプロジェクションマッピング,” 研究報告コンピュータビジョンとイメージメディア（CVIM）, 2019-CVIM-215(13), pp. 1-5, 2019."
+      - cite: "浜崎巧, 伊藤勇太, 廣井裕一, **岩井大輔**, 杉本麻樹, “[解説]光学透過型へツドマウントディスプレイを組み合わせた高ダイナミックレンジなプロジェクションマッピング,” 電子情報通信学会技術研究報告, Vol. 118, No. 405, pp. 63-67, 2019."
         links:
           - { icon: "🏆", label: "SIG-MR賞", url: "http://sigmr.vrsj.org/awards.html" }
       - cite: "松井孝太, 佐藤宏介, **岩井大輔**, “バーチャルハンドの視覚効果による操作者への疑似触覚フィードバック,” 計測自動制御学会システムインテグレーション部門講演会 （SI2018）, pp. 377-380, 2018."
@@ -1176,7 +1176,7 @@ sections:
           - { icon: "📄", label: "Preprint", url: "/share/paper/Iwai_PRMU18.pdf" }
       - cite: "**岩井大輔**, “レーザープロジェクタドローン,” 第23回レーザーディスプレイ技術研究会講演予稿集, pp. 6-13 (2018)."
         links: []
-      - cite: "峯隆太郎, **岩井大輔**, 日浦慎作, 佐藤宏介, “非平面透明層によるリアプロジェクションの画素密度均一化,” 電子情報通信学会技術研究報告, Vol 117, No. 266, pp. 23-26, 2017."
+      - cite: "峯隆太郎, **岩井大輔**, 日浦慎作, 佐藤宏介, “非平面透明層によるリアプロジェクションの画素密度均一化,” 映像情報メディア学会技術報告, Vol. 41, No. 36, pp. 23-26, 2017."
         links: []
       - cite: "竹澤拓朗, **岩井大輔**, 佐藤宏介, 原利宏, 村瀬健二, “自動車内装意匠設計における投影型複合現実感技術を用いた視覚変形と表面質感変調に関する研究,” 公益社団法人自動車技術会 2017年秋季大会学術講演会講演予稿集, pp. 1319-1324, 2017."
         links: []
@@ -1198,16 +1198,16 @@ sections:
         links: []
       - cite: "竹澤拓朗, **岩井大輔**, 佐藤宏介, 原利宏, 村瀬健二, “自動車内装デザイン設計支援のためのプロジェクション方式複合現実技術を用いた表面質感操作システムの構築,” 電子情報通信学会総合大会講演論文集, D-11-46, 2017."
         links: []
-      - cite: "浅井唯貴, 上田雄太, **岩井大輔**, 佐藤宏介, “拡張身体投影システムを搭載したスマート車椅子,” 情報処理学会研究報告, Vol. 2017-AAC-3, No. 14, 2017."
+      - cite: "浅井唯貴, 上田雄太, **岩井大輔**, 佐藤宏介, “拡張身体投影システムを搭載したスマート車椅子,” 電子情報通信学会技術研究報告, Vol. 116, No. 519, pp. 73-79, 2017."
         links: []
-      - cite: "青木芽衣, **岩井大輔**, 佐藤宏介, “視温覚融合投影インタフェースにおける適切な温覚刺激呈示方法の検討,” 研究報告コンピュータビジョンとイメージメディア（CVIM）, 2017-CVIM-205(43), pp. 1-6, 2017."
+      - cite: "青木芽衣, **岩井大輔**, 佐藤宏介, “視温覚融合投影インタフェースにおける適切な温覚刺激呈示方法の検討,” 電子情報通信学会技術研究報告, Vol. 116, No. 412, pp. 271-276, 2017."
         links: []
-      - cite: "北嶋友喜, **岩井大輔**, 佐藤宏介, “光センサを用いたレーザプロジェクタの走査計測に基づく位置・姿勢推定,” 研究報告コンピュータビジョンとイメージメディア（CVIM）, 2017-CVIM-205(10), pp. 1-4, 2017."
+      - cite: "北嶋友喜, **岩井大輔**, 佐藤宏介, “光センサを用いたレーザプロジェクタの走査計測に基づく位置・姿勢推定,” 電子情報通信学会技術研究報告, Vol. 116, No. 412, pp. 59-62, 2017."
         links:
           - { icon: "🏆", label: "SIG-MR賞", url: "http://sigmr.vrsj.org/awards.html" }
       - cite: "吉山仁望, **岩井大輔**, 佐藤宏介, “符号化間歇照明に基づく照明識別と昼間化画像処理,” ビジョン技術の実利用ワークショップViEW2016講演論文集, OS5-H1(IS2-29), 2016."
         links: []
-      - cite: "井澤英俊, **岩井大輔**, 佐藤宏介, “投影対象の形状に適応したフォーカススイープ投影によるプロジェクタの被写界深度合成,” 電子情報通信学会技術研究報告, Vol. 116, No. 280, pp. 17-20, 2016."
+      - cite: "井澤英俊, **岩井大輔**, 佐藤宏介, “投影対象の形状に適応したフォーカススイープ投影によるプロジェクタの被写界深度合成,” 映像情報メディア学会技術報告, Vol. 40, No. 36, pp. 17-20, 2016."
         links: []
       - cite: "奥谷凪, **岩井大輔**, 佐藤宏介, “視覚的形状操作において実物体表面質感を毀損しないステレオ投影の基礎検討,” 人工知能学会全国大会（第30回）論文集, 2I5-OS-07b-4 (2 pages), 2016."
         links: []
@@ -1313,7 +1313,7 @@ sections:
         links: []
       - cite: "三木麻理子, **岩井大輔**, 佐藤宏介, “補色多重化偏光投影による実影のみでアクセス可能な映像情報隠蔽,” 電子情報通信学会技術研究報告, Vol. 111, No. 379, pp. 139-144, 2012. (第36回複合現実感研究会)"
         links: []
-      - cite: "日野直登, **岩井大輔**, 佐藤宏介, “フォトクロミック材料を用いた投影面の反射率変調による高コントラスト投影表示,” 電子情報通信学会技術研究報告, Vol. 111, No. 379, pp. 145-150, 2012. (第36回複合現実感研究会)"
+      - cite: "日野直登, **岩井大輔**, 佐藤宏介, “フォトクロミック材料を用いた投影面の反射率変調による高コントラスト投影表示,” 電子情報通信学会技術研究報告, Vol. 111, No. 380, pp. 145-150, 2012. (第36回複合現実感研究会)"
         links: []
       - cite: "松本翔平, **岩井大輔**, 佐藤宏介, “着座中の体位揺動センシングを用いた行動認識システム,” 平成23年度情報処理学会関西支部支部大会講演論文集, C-27 (2 pages), 2011."
         links: []
