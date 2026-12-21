@@ -566,6 +566,8 @@ sections:
       - cite: "Koyo Nakashima, Shiva Sinaei, Hiroki Kusuyama, **Daisuke Iwai**, and Tomoya Nakamura, “Direct Hologram Capture Using a Fresnel Lensless Camera for Holographic Telepresence,” In Proceedings of ACM SIGGRAPH Asia 2026 Posters, Article No. 34, 1-3, 2026."
         links:
           - { icon: "📄", label: "ACM", url: "https://doi.org/10.1145/3829333.3847897" }
+      - cite: "Michihiro Kishi, Takashi Amesaka, and **Daisuke Iwai**, “Weight Perception Modulation via Directional Vibration on the Fingernail,” In Proceedings of AsiaHaptics 2026, Demo09, 2026."
+        links: []
       - cite: "Yuto Takeuchi and **Daisuke Iwai**, “Multimodal Integration of Visual Masking and Phantom Sensation for 3D Object Interaction in Hand Projection,” In Proceedings of IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW), pp. 569-573, 2026."
         links:
           - { icon: "🎖️", label: "Best Paper Honorable Mention Award (International Workshop on Virtual Reality for Human and Spatial Augmentation 2026)", url: "https://sites.google.com/vogue.cs.titech.ac.jp/VR-HSA" }
@@ -843,6 +845,16 @@ sections:
     title_en: "Domestic Conference Presentations"
     title_ja: "国内会議発表"
     entries:
+      - cite: "Shiva Sinaei, Hang-Yun Chi, Hodaka Kawachi, **Daisuke Iwai**, and Tomoya Nakamura, “Panoramic Scene Imaging from Transparent Spherical Shell Reflections,” Optics & Photonics Japan 2026, 18aE7, 2026."
+        links: []
+      - cite: "中島功陽, Shiva Sinaei, 楠山弘基, **岩井大輔**, 中村友哉, “フレネルレンズレスカメラを用いたホログラフィックストリーミング,” Optics & Photonics Japan 2026, 17pE16, 2026."
+        links: []
+      - cite: "森川理佐子, **岩井大輔**, 中村友哉, “ホログラフィックミラーと凸レンズを用いた直立型空中実像表示スクリーンの開発,” Optics & Photonics Japan 2026, 17pE15, 2026."
+        links: []
+      - cite: "早形友希, 長原一, **岩井大輔**, 中村友哉, “密着型三次元画像スキャナの実現に向けた微分可能な屈折率分布型レンズシミュレータの開発,” Optics & Photonics Japan 2026, 17pE14, 2026."
+        links: []
+      - cite: "清水聖也, 森田崇文, 上堀まい, 伊藤雄一, **岩井大輔**, 雨坂宇宙, “TasteFlow Tube: 空気層による味溶液のセグメント化を用いた時系列液体味覚提示,” 第34回インタラクティブシステムとソフトウェアに関するワークショップ (WISS 2026) 論文集, pp. 141-148, 2026."
+        links: []
       - cite: "伊藤走太, 中島功陽, **岩井大輔**, 中村友哉, “照明依存像再生に向けた光線-波面型CGH技術の開発,” 第26回情報フォトニクス研究グループ研究会(秋合宿), p. 26, 2026."
         links: []
       - cite: "水野大久真, **岩井大輔**, 中村友哉, “多重化相補符号を用いたワンショット・レンズレス 3D カメラの基礎検討,” 第26回情報フォトニクス研究グループ研究会(秋合宿), p. 27, 2026."
