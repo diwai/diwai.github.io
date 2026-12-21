@@ -372,8 +372,9 @@ sections:
           - { icon: "📄", label: "ACM", url: "https://doi.org/10.1145/3830398.3830604" }
           - { icon: "🌐", label: "Project page", url: "https://www.xr.sys.es.osaka-u.ac.jp/projects/26-11-02-imoto-uist/", url_en: "https://www.xr.sys.es.osaka-u.ac.jp/en/projects/26-11-02-imoto-uist/" }
           - { icon: "📺", label: "Teaser", url: "https://youtu.be/ceCwP54D7yg" }
-      - cite: "Takumi Kawano, Kohei Miura, **Daisuke Iwai**, “Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras,” CVPR 2026 (oral)"
+      - cite: "Takumi Kawano, Kohei Miura, and **Daisuke Iwai**, “Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras,” In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 21432-21441, 2026 (oral)."
         links:
+          - { icon: "📄", label: "IEEE", url: "https://doi.org/10.1109/CVPR54509.2026.02013" }
           - { icon: "📄", label: "Preprint", url: "https://arxiv.org/abs/2604.24024" }
       - cite: "Hiroki Kusuyama, Tomoya Nakamura, **Daisuke Iwai**, “Coded aperture optimization for mitigating aberration in large-format Fresnel lens towards shadowless projection mapping,” Proc. SPIE 13821, Optical Architectures for Displays and Sensing in Augmented, Virtual, and Mixed Reality (AR, VR, MR) VII, 1382106 (4 pages) (5 March 2026)"
         links: []
