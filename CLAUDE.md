@@ -49,8 +49,9 @@ Hugo 製の個人研究者サイト。**このファイルは Claude Code に前
 ## SEO / Google Search Console（2026-08〜）
 
 - 所有権確認は HTML タグ方式（`params.googleSiteVerification`）。robots.txt・canonical・OGP・hreflang（x-default 含む）・sitemap `lastmod` 出力済み
-- 状況: `/` と `/en/publications/` は登録済み。`/publications/` はクロール済み待ち。`/en/` は「重複」判定で検証中
+- 状況（2026-12-24）: `/`・`/en/`・`/publications/` は登録済み。`/en/publications/` のみ「クロール済み - インデックス未登録」（最終クロール 2026-08-15、再クロール待ち。インデックス登録リクエスト済みにする）
 - **サイトマップ送信の「取得できませんでした」は見た目だけ**（Googlebot は取得済み、全 URL 認識済み）。`sitemap.xml` は登録対象外なので「修正を検証」は押さない。これ以上の対処は不要と結論済み
+- 2026-12-24 の再調査: `sitemap.xml`・`ja/`・`en/` のサイトマップは HTTP 200・XML 正常・公式スキーマ検証 OK（hreflang の `xhtml:link` は仕様どおり）。URL 検査のライブテストは「登録可能」、詳細画面は最終読み込み 2026-12-11 だが「読み込めませんでした」（0 件）。ファイル側に欠陥なし＝Google 側の処理失敗。切り分けのため hreflang・lastmod なしの最小版 `static/sitemap-simple.xml`（4 URL・手書き、自動生成ではない）を置いた。これが通れば Hugo 出力側が原因、通らなければ Google 側と確定して**このファイルは削除**する
 - 効く施策は被リンク（XR グループサイト・researchmap・大阪大学研究者総覧から `https://diwai.github.io/` へ）
 
 ## やらないと決めたこと
